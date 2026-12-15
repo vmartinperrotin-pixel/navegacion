@@ -72,6 +72,25 @@
     top.addEventListener("click", function () { window.scrollTo({ top: 0 }); });
   }
 
+  /* ---------- Videos de YouTube: el reproductor se carga solo al pulsar ----------
+     (sin conexión a YouTube hasta que se pide el video; desde un archivo local
+     el enlace abre el video en YouTube, porque el reproductor exige un sitio web) */
+  if (location.protocol === "http:" || location.protocol === "https:") {
+    document.querySelectorAll("a.video-facade[data-youtube]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        var id = a.getAttribute("data-youtube");
+        var frame = document.createElement("iframe");
+        frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0";
+        frame.title = a.getAttribute("aria-label") || "Video de YouTube";
+        frame.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen");
+        frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        a.replaceWith(frame);
+        frame.focus();
+      });
+    });
+  }
+
   /* ---------- Visor de imágenes ---------- */
   var images = Array.prototype.slice.call(
     document.querySelectorAll(".post-body img, .gallery img, .document img, .zoomable img")

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navegación Costera — Viento y corriente</title>
+<meta name="description" content="Definición, Trazado de líneas de rumbo, Determinación de distancias, Tiempo estimado de navegación, Corrección de la estima por efectos de viento, corriente y error de giro,…">
+<meta name="author" content="P. N. Adriana Cañedo">
+<meta name="theme-color" content="#4e464f">
+<meta property="og:title" content="Navegación Costera — Viento y corriente">
+<meta property="og:description" content="Definición, Trazado de líneas de rumbo, Determinación de distancias, Tiempo estimado de navegación, Corrección de la estima por efectos de viento, corriente y error de giro,…">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<link rel="icon" href="../assets/img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/estilos.css">
+<script src="../assets/js/main.js" defer></script>
+</head>
+<body class="theme-costera">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 6.5l3 9.5-3 9.5-3-9.5z" fill="currentColor" transform="rotate(45 16 16)"/><path d="M16 6.5l3 9.5h-6z" fill="#fff" transform="rotate(45 16 16)"/><circle cx="16" cy="16" r="1.8" fill="#111"/></svg><span class="brand-text">Navegación<span class="brand-sub">P. N. Adriana Cañedo</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menú</span></button>
+    <nav class="mainnav" id="menu-principal" aria-label="Secciones del sitio">
+      <ul>
+        <li><a href="../index.html">Página principal</a></li>
+        <li><a href="../cultura-maritima/index.html">Cultura marítima y más...</a></li>
+        <li><a href="../navegacion-costera/index.html" class="is-current">Navegación Costera</a></li>
+        <li><a href="../navegacion-maritima/index.html">Navegación marítima</a></li>
+        <li><a href="../rumbo-al-horizonte/index.html">360° Rumbo al horizonte</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="costera-header"><div class="wrap"><img src="../assets/img/costera/logo.png" width="302" height="70" alt="Navegación Costera"></div></div>
+<div class="gs-banner"><img src="../assets/img/costera/banner-estima.jpg" width="720" height="323" alt="" fetchpriority="high"></div>
+<main id="contenido" tabindex="-1">
+<div class="gs-page">
+  <div class="wrap gs-layout">
+    <aside class="gs-side"><details class="gs-menu" data-desktop-open><summary>Menú del curso</summary><nav aria-label="Páginas del curso Navegación I"><ul><li><a href="index.html">Presentación</a></li><li><a href="programa-del-curso.html">Programa del curso</a></li><li><details open><summary><a href="temas.html">Temas</a></summary><ul><li><details><summary><span>Introducción</span></summary><ul><li><a href="tipos-de-navegacion.html">Tipos de Navegación</a></li><li><a href="introduccion-actividad-1.html">Actividad 1</a></li><li><a href="introduccion-actividad-2.html">Actividad 2</a></li></ul></details></li><li><details><summary><a href="coordenadas-terrestres.html">Coordenadas Terrestres</a></summary><ul><li><a href="a1-lineas-de-la-tierra.html">A1 - Líneas de la Tierra</a></li><li><details><summary><a href="latitud-y-longitud.html">Latitud y Longitud</a></summary><ul><li><a href="a2-coordenadas-terrestres.html">A2 - Coordenadas Terrestres</a></li></ul></details></li><li><details><summary><a href="latitud-media.html">Latitud media, diferencia lat - long</a></summary><ul><li><a href="ejercicios-dif-lat-long.html">Ejercicios dif. lat., long</a></li></ul></details></li><li><details><summary><a href="apartamiento.html">Apartamiento - definiciones</a></summary><ul><li><a href="ejercicios-apartamiento.html">Ejercicios apartamiento</a></li></ul></details></li></ul></details></li><li><details><summary><a href="direccion-de-la-navegacion.html">Dirección de la navegación</a></summary><ul><li><a href="rumbos.html">Rumbos</a></li><li><details><summary><a href="variacion-magnetica.html">Variación Magnética</a></summary><ul><li><a href="e2-calculos-de-variacion.html">E 2 - Cálculos de Variación</a></li></ul></details></li><li><a href="desvio.html">Desvío</a></li></ul></details></li><li><details><summary><a href="equipo-de-ploteo.html">Equipo de ploteo</a></summary><ul><li><a href="compas-de-puntas.html">Compás de puntas</a></li><li><details><summary><a href="escuadras-azimutales.html">Escuadras azimutales</a></summary><ul><li><a href="e1-coordenadas-142.html">E 1 - Coordenadas 142</a></li><li><a href="e2-distancias.html">E 2 - Distancias</a></li><li><a href="e3-determinar-rumbos.html">E 3 - Determinar Rumbos</a></li></ul></details></li></ul></details></li><li><details><summary><a href="marcaciones-y-demoras.html">Marcaciones y Demoras</a></summary><ul><li><a href="definiciones-marcaciones-y-demoras.html">Definiciones - Marcaciones y Demoras</a></li><li><a href="conversiones-marcaciones-y-demoras.html">Conversiones - Marcaciones y Demoras</a></li><li><a href="instrumentos-para-observar.html">Instrumentos para observar</a></li></ul></details></li><li><details><summary><a href="compas-magnetico.html">Compás Magnético</a></summary><ul><li><a href="aguja-magnetica.html">Aguja magnética</a></li><li><a href="magnetismo-en-el-buque.html">Magnetismo en el buque</a></li><li><a href="desvio-y-tablilla-de-desvios.html">Desvío y tablilla de desvíos</a></li><li><details><summary><a href="elaboracion-de-una-tablilla-de-desvios.html">Elaboración de una tablilla de desvíos</a></summary><ul><li><a href="a1-cuestionario-compas.html">A 1 - Cuestionario Compás</a></li><li><a href="e1-problemas-compas.html">E 1 - Problemas Compas</a></li><li><a href="actividad-compas-magnetico.html">Actividad Compás Magnético</a></li><li><a href="mapa-interactivo-compas-magnetico.html">Mapa interactivo_Compás Magnético</a></li></ul></details></li></ul></details></li><li><details><summary><a href="girocompas.html">Girocompás</a></summary><ul><li><a href="inercia-giroscopica.html">Inercia giroscópica</a></li><li><a href="ventajas-del-girocompas.html">Ventajas del Girocompás</a></li><li><a href="partes-del-girocompas.html">Partes del Girocompás</a></li><li><details><summary><a href="errores-del-girocompas.html">Errores del Girocompás</a></summary><ul><li><a href="a1-girocompas.html">A 1 - Girocompás</a></li><li><a href="ejercicios-de-girocompas.html">Ejercicios de girocompás</a></li></ul></details></li></ul></details></li><li><details><summary><a href="publicaciones-nauticas.html">Publicaciones Náuticas</a></summary><ul><li><a href="cartas-nauticas.html">Cartas Náuticas</a></li><li><a href="catalogo-publicaciones.html">Catálogo/publicaciones</a></li><li><details><summary><a href="aviso-a-los-marinos.html">Aviso a los marinos</a></summary><ul><li><a href="a2-cuestionario-publicaciones.html">A 2 - Cuestionario publicaciones</a></li><li><a href="ejercicios-actualizacion-de-publicaciones.html">Ejercicios Actualización de Publicaciones</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="navegacion-de-estima.html">Navegación de estima</a></summary><ul><li><a href="a1-vocabulario.html">A 1 - Vocabulario</a></li><li><a href="practicas-c-142.html">Prácticas C-142</a></li><li><a href="estimated-position.html">Estimated position</a></li><li><details open><summary><a href="viento-y-corriente.html" aria-current="page">Viento y corriente</a></summary><ul><li><a href="ejercicios-ab.html">Ejercicios Ab</a></li></ul></details></li><li><details><summary><a href="estima-analitica.html">Estima Analítica</a></summary><ul><li><a href="ejercicio-loxo.html">Ejercicio Loxo</a></li></ul></details></li></ul></details></li><li><details><summary><a href="navegacion-costera.html">Navegación Costera</a></summary><ul><li><a href="precauciones.html">Precauciones</a></li><li><a href="lineas-de-posicion.html">Lineas de posición</a></li><li><a href="nc-actividad-2.html">Actividad 2</a></li><li><a href="nc-ejercicio-1.html">Ejercicio 1</a></li><li><a href="nc-ejercicio-2.html">Ejercicio 2</a></li><li><a href="nc-ejercicio-3.html">Ejercicio 3</a></li></ul></details></li></ul></details></li><li><a href="recursos.html">Recursos</a></li><li><a href="retroalimentacion.html">Retroalimentación</a></li><li><a href="videos-youtube.html">Videos (YouTube)</a></li><li><a href="videos-tiktok.html">Videos (TikTok)</a></li><li><a href="tarea.html">Tarea</a></li><li><a href="autor.html">Autor</a></li></ul></nav></details></aside>
+    <div class="gs-main">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Navegación</a></li><li><a href="index.html">Navegación Costera</a></li><li><a href="temas.html">Temas</a></li><li><a href="navegacion-de-estima.html">Navegación de estima</a></li><li aria-current="page">Viento y corriente</li></ol></nav>
+      <article class="gs-article">
+        <h1 class="gs-title">Navegación de estima</h1>
+<figure class="gs-fig logo"><img src="../assets/img/costera/timon.jpg" width="473" height="274" alt="Timón con ancla"></figure>
+<div class="gs-box">
+<p class="just">Definición, Trazado de líneas de rumbo, Determinación de distancias, Tiempo estimado de navegación, Corrección de la estima por efectos de viento, corriente y error de giro, Aplicación de fórmulas de estima, Obtención de situaciones de estima.</p>
+<ul><li>Determina en forma práctica la posición del buque, utilizando el método apropiado, para obtener una situación por estima.</li></ul>
+</div>
+<hr class="gs-hr">
+<h2 class="gs-h boxed">Efecto de viento y corrientes.</h2>
+<p>Los <em>vientos</em> y las <em>corrientes marinas</em>, ejercen acción sobre el casco del buque, alterando su rumbo y velocidad, por lo tanto las posiciones reales no coincidirán con las previstas, siendo necesario valorar su efecto. El <em>abatimiento</em> y la <em>deriva</em> afectan el desplazamiento del buque sobre la ruta trazada, por lo que resulta necesario considerar cuales son el <em>rumbo y velocidad</em> que <em>efectivamente</em> lleva.</p>
+<p>El <em>abatimiento (ab)</em> es ocasionado por la acción del viento sobre la estructura del buque, haciéndolo seguir un rumbo que <em>no coincide</em> con el trazado en la carta y el rumbo al que se gobierna; al desplazarse en una dirección distinta también variará su velocidad.</p>
+<p class="gs-formula">Rs = Rumbo verdadero + abatimiento</p>
+<p>Los abatimientos son positivos a estribor y negativos a babor.</p>
+<p class="just">Si te percatas de abatimiento y se quiere llevar la derrota trazada, habrá que corregir el rumbo cayendo a barlovento un número de grados igual a los de abatimiento.</p>
+<p class="just">La dirección del viento siempre se considerará de donde viene y la fuerza o intensidad representara la magnitud del vector. Cuando el buque se encuentra navegando, el viento obtenido será relativo por lo tanto se debe calcular la dirección e intensidad verdadera del viento.</p>
+<figure class="gs-fig"><img src="../assets/img/costera/viento-y-corriente-1.jpg" width="613" height="430" alt="Efecto del viento: rumbo verdadero, abatimiento y rumbo de superficie"><figcaption class="left">Ab: ángulo formado por la línea proa-popa con la dirección del movimiento del buque sobre la superficie del mar</figcaption></figure>
+<p class="just">Las <em>corrientes</em> son generadas por diferentes factores: circulación de los vientos, densidad del agua de mar, profundidad de la región, temperatura del océano, por lo tanto tendremos diferentes tipos. Se definen como grandes desplazamientos de masas de agua que siguen cursos determinados dentro de los océanos, dentro de algunas zonas su dirección e intensidad son constantes. Un buque que este dentro del seno de una corriente se desplazará con ella alterando su derrota, a lo que conocemos como <em>deriva;</em> por lo que es importante tener siempre conocimiento de la posición del buque constantemente para corregir los posibles desvíos que se presenten.</p>
+<figure class="gs-fig"><img src="../assets/img/costera/viento-y-corriente-2.jpg" width="620" height="344" alt="Triángulo de velocidades: rumbo verdadero o de superficie, rumbo de la corriente, rumbo efectivo y resultante"><figcaption class="left">Triángulo de velocidades - corrientes.</figcaption></figure>
+<p class="just">El buque será afectado por la dirección e intensidad de la corriente y se desplazara con respecto al fondo con el rumbo y velocidad resultantes del conjunto de las dos.</p>
+<p class="just">Para resolver estos problemas utilizamos vectores como vemos en el triángulo de velocidades, donde siempre tendremos estos 6 datos:</p>
+<ul class="gs-indent">
+<li>Rc - Ic</li>
+<li>Rv - Vb</li>
+<li>Re - Ve</li>
+</ul>
+<p class="gs-btns"><a class="gs-btn" href="ejercicios-ab.html">Ejercicios de Abatimiento</a><a class="gs-btn" href="estima-analitica.html">Estima analítica</a></p>
+
+      </article>
+      <nav class="gs-pager" aria-label="Página anterior y siguiente"><a class="prev" href="estimated-position.html"><span>Anterior</span>Estimated position</a><a class="next" href="ejercicios-ab.html"><span>Siguiente</span>Ejercicios Ab</a></nav>
+      <p class="contacto"><span>Adriana Cañedo S.</span><span>canedo.saab@gmail.com</span></p>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h2>Navegación</h2>
+      <p>P. N. Adriana Cañedo</p>
+    </div>
+    <nav aria-label="Páginas del sitio">
+      <h2>Páginas.</h2>
+      <ul>
+        <li><a href="../index.html">Página principal</a></li>
+        <li><a href="../cultura-maritima/index.html">Cultura marítima y más...</a></li>
+        <li><a href="../navegacion-costera/index.html">Navegación Costera</a></li>
+        <li><a href="../navegacion-maritima/index.html">Navegación marítima</a></li>
+        <li><a href="../rumbo-al-horizonte/index.html">360° Rumbo al horizonte</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</body>
+</html>

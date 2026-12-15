@@ -61,6 +61,11 @@
     });
   });
 
+  /* ---------- Menú del curso (Navegación Costera): abierto en pantallas anchas ---------- */
+  if (window.matchMedia('(min-width: 901px)').matches) {
+    document.querySelectorAll('details[data-desktop-open]').forEach(function (d) { d.open = true; });
+  }
+
   /* ---------- Volver arriba ---------- */
   var top = document.querySelector(".to-top");
   if (top) {
@@ -80,9 +85,24 @@
       a.addEventListener("click", function (e) {
         e.preventDefault();
         var id = a.getAttribute("data-youtube");
+        var list = a.getAttribute("data-list");
         var frame = document.createElement("iframe");
-        frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0";
+        frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0" +
+          (list ? "&list=" + encodeURIComponent(list) : "");
         frame.title = a.getAttribute("aria-label") || "Video de YouTube";
+        frame.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen");
+        frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        a.replaceWith(frame);
+        frame.focus();
+      });
+    });
+    document.querySelectorAll("a.video-facade[data-tiktok]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        var frame = document.createElement("iframe");
+        frame.src = "https://www.tiktok.com/player/v1/" + encodeURIComponent(a.getAttribute("data-tiktok")) +
+          "?autoplay=1&rel=0&music_info=1&description=1";
+        frame.title = a.getAttribute("aria-label") || "Video de TikTok";
         frame.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen");
         frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
         a.replaceWith(frame);
